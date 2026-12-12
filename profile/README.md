@@ -1,13 +1,14 @@
 
-<div align="center"><img width="961" height="863" alt="app-preview" src="https://github.com/user-attachments/assets/83b9d3e6-5f1a-452f-bced-d20fa83b2371" />
+<div align="center">
 
-<img width="1990" height="713" alt="banner" src="https://github.com/user-attachments/assets/278b425a-9771-4fd2-b1cd-529e8e76e864" />
+  <img width="100%" alt="banner" src="https://github.com/user-attachments/assets/278b425a-9771-4fd2-b1cd-529e8e76e864" />
 
   <h3>이 길로 보내도 될까, 데이터로 답합니다.</h3>
   <p>공공데이터와 AI를 활용한 어린이 통학로 위험 분석 서비스</p>
   <p>2026 안양시 공공데이터 AI활용 대학생 경진대회 · 팀 아이좋아</p>
 
   <a href="https://ibom-web.vercel.app/"><strong>🔗 서비스 바로가기</strong></a>
+
 </div>
 
 ---
@@ -19,7 +20,7 @@
 단순히 아이의 현재 위치를 확인하는 것을 넘어, 아이가 지나가는 길의 위험도를 확인하고 부모에게는 판단 근거를, 아이에게는 이해하기 쉬운 안내를, 행정에는 개선 우선순위를 제공합니다.
 
 | 학부모 | 어린이 | 행정 |
-| :--- | :--- | :--- |
+| :---: | :---: | :---: |
 | 통학로 위험도 및 판단 근거 확인 | 위험구역별 이해하기 쉬운 안내 | 개선 후보지와 우선순위 확인 |
 
 ## 02. Problem | 문제 정의
@@ -39,26 +40,27 @@
 ### 3-1. 위험도 지도 및 맞춤 안내
 
 <div align="center">
-  <img width="961" height="863" alt="app-preview" src="https://github.com/user-attachments/assets/7c055a36-1e3b-4176-913c-b175781342fd" />
+  <img width="480" alt="app-preview" src="https://github.com/user-attachments/assets/7c055a36-1e3b-4176-913c-b175781342fd" />
 </div>
 
 | 위험도 지도 | 위험구역 안내 |
 | :---: | :---: |
-| <img width="776" height="1394" alt="app-risk-map" src="https://github.com/user-attachments/assets/70622f61-4591-4b8d-ae06-da22650295f3" /> | <img width="776" height="1392" alt="app-risk-alert" src="https://github.com/user-attachments/assets/b989a703-4555-4de2-aba5-34785d814509" />
-
+| <img width="240" alt="app-risk-map" src="https://github.com/user-attachments/assets/70622f61-4591-4b8d-ae06-da22650295f3" /> | <img width="240" alt="app-risk-alert" src="https://github.com/user-attachments/assets/b989a703-4555-4de2-aba5-34785d814509" /> |
 | 아이의 위치·방향과 위험도 4색 지도 | 사고 이력과 판단 근거, 부모용 안내 |
 
 ### 3-2. 위험구역 분석 대시보드
 
-<img width="1526" height="700" alt="web-risk-dashboard" src="https://github.com/user-attachments/assets/b94f0110-b604-42af-91ca-e1379594de81" />
-
+<div align="center">
+  <img width="100%" alt="web-risk-dashboard" src="https://github.com/user-attachments/assets/b94f0110-b604-42af-91ca-e1379594de81" />
+</div>
 
 사고 이력과 환경 데이터를 바탕으로 위험구역 및 격자별 위험도를 시각화합니다.
 
 ### 3-3. 행정용 분기 리포트
 
-<img width="1760" height="793" alt="admin-report" src="https://github.com/user-attachments/assets/ba8e8be1-e7d0-4d33-bd04-f8beb472f09e" />
-
+<div align="center">
+  <img width="800" alt="admin-report" src="https://github.com/user-attachments/assets/ba8e8be1-e7d0-4d33-bd04-f8beb472f09e" />
+</div>
 
 학부모 제보를 사고 이력 및 CCTV 데이터와 결합하고, 개선 후보지의 우선순위를 제시하는 분기 리포트로 연결합니다. 최종 행정 판단은 현장 확인을 거칩니다.
 
@@ -78,8 +80,9 @@
 
 ## 05. AI Pipeline | AI 분석 구조
 
-<img width="2184" height="859" alt="ai-pipeline" src="https://github.com/user-attachments/assets/3617c549-3017-4dd0-8050-4911919c0cff" />
-
+<div align="center">
+  <img width="100%" alt="ai-pipeline" src="https://github.com/user-attachments/assets/3617c549-3017-4dd0-8050-4911919c0cff" />
+</div>
 
 | 단계 | 기술 | 역할 |
 | :--- | :--- | :--- |
@@ -89,15 +92,9 @@
 
 생성형 AI는 위험도를 직접 판단하지 않습니다. 산출된 등급, 사고 건수, EPDO, 판정 이유를 읽기 쉬운 문장으로 변환하며, 숫자 대조 및 안전 단정 표현 차단을 거칩니다.
 
-<div align="center">
- <img width="768" height="932" alt="mascot-parent" src="https://github.com/user-attachments/assets/64d69cca-9d8f-45fa-9e58-5df56f4eaa39" />
-
-<img width="706" height="908" alt="mascot-child" src="https://github.com/user-attachments/assets/df8ac46d-e177-405a-961f-07f84b3ea6eb" />
-
-</div>
-
 | 부모용 안내 예시 | 아이용 안내 예시 |
-| :--- | :--- |
+| :---: | :---: |
+| <img height="130" alt="mascot-parent" src="https://github.com/user-attachments/assets/64d69cca-9d8f-45fa-9e58-5df56f4eaa39" /> | <img height="130" alt="mascot-child" src="https://github.com/user-attachments/assets/df8ac46d-e177-405a-961f-07f84b3ea6eb" /> |
 | 흥안대로 교차로에서 3년간 사고 60건, 사망 1건·중상 13명이 있었습니다. 이 교차로를 피하는 경로로 보내주세요. | 이 큰 사거리는 크게 다친 사람이 있던 곳이야. 다른 길로 돌아가자. |
 
 ## 06. Validation | 모델 검증
@@ -105,8 +102,7 @@
 ### 6-1. 위험구역 교차검증
 
 <div align="center">
-<img width="678" height="711" alt="risk-validation" src="https://github.com/user-attachments/assets/5c722d3a-407d-44ac-8167-34160d77a12f" />
-
+  <img width="280" alt="risk-validation" src="https://github.com/user-attachments/assets/5c722d3a-407d-44ac-8167-34160d77a12f" />
 </div>
 
 DBSCAN으로 도출한 위험구역과 공식 사고다발지역을 비교한 결과, 공식 118개소 중 95개소가 겹쳤습니다(약 81%).
@@ -119,8 +115,9 @@ DBSCAN으로 도출한 위험구역과 공식 사고다발지역을 비교한 �
 | :---: | :---: | :---: | :---: |
 | **0.892** | **0.868** | 0.796 | 0.748 |
 
-<img width="2184" height="846" alt="model-performance" src="https://github.com/user-attachments/assets/fe097a91-f652-413b-abe2-ca5e38b25219" />
-
+<div align="center">
+  <img width="100%" alt="model-performance" src="https://github.com/user-attachments/assets/fe097a91-f652-413b-abe2-ca5e38b25219" />
+</div>
 
 ### 6-3. 생성형 AI 검증
 
@@ -130,8 +127,9 @@ DBSCAN으로 도출한 위험구역과 공식 사고다발지역을 비교한 �
 
 **기존 서비스가 '어디 있나'를 묻는다면, 아이봄은 '이 길이 괜찮나'를 묻습니다.**
 
-<img width="2184" height="863" alt="service-comparison" src="https://github.com/user-attachments/assets/ee0c774d-c381-45f1-9d9b-ebdeebcffa95" />
-
+<div align="center">
+  <img width="100%" alt="service-comparison" src="https://github.com/user-attachments/assets/ee0c774d-c381-45f1-9d9b-ebdeebcffa95" />
+</div>
 
 ## 08. Tech Stack | 핵심 기술
 
@@ -161,7 +159,11 @@ DBSCAN으로 도출한 위험구역과 공식 사고다발지역을 비교한 �
 ---
 
 <div align="center">
-<img width="731" height="904" alt="mascot-walking" src="https://github.com/user-attachments/assets/32f62271-4322-4a1c-8704-adcfdc0e6780" />
+
+  <img width="150" alt="mascot-walking" src="https://github.com/user-attachments/assets/32f62271-4322-4a1c-8704-adcfdc0e6780" />
+
   <h3>아이가 덜 조심해도 되는 길로, 아이봄.</h3>
- <img width="2044" height="600" alt="logo-orange" src="https://github.com/user-attachments/assets/88738f91-25e0-406f-b8a2-d93c19a43fe6" />
+
+  <img width="180" alt="logo-orange" src="https://github.com/user-attachments/assets/88738f91-25e0-406f-b8a2-d93c19a43fe6" />
+
 </div>
