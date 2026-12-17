@@ -12,6 +12,8 @@
 </div>
 
 ---
+## 00. Architecture
+<img width="1920" height="1080" alt="ibom_architecture_people" src="https://github.com/user-attachments/assets/be5d2445-66c7-4d71-b858-3bfcf150527e" />
 
 ## 01. Project Overview | 프로젝트 소개
 
